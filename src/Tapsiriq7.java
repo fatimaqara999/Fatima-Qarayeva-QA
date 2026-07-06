@@ -7,14 +7,14 @@ public class Tapsiriq7 {
         int yas = skaner.nextInt();
 
         System.out.print("Aylıq gəlirinizi daxil edin: ");
-        double aylıqGelir = skaner.nextDouble();
+        double ayliqGelir = skaner.nextDouble();
 
         System.out.print("Kredit məbləğini daxil edin: ");
         double kreditMeblegi = skaner.nextDouble();
 
         // Hər şərt ayrıca yoxlanılır
         boolean yasUygundur = (yas >= 21 && yas <= 65);
-        boolean gelirUygundur = (aylıqGelir > 800);
+        boolean gelirUygundur = (ayliqGelir > 800);
         boolean meblegUygundur = (kreditMeblegi >= 300 && kreditMeblegi <= 50000);
 
         boolean hamisiOk = true;
